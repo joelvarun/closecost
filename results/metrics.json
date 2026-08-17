@@ -1,0 +1,236 @@
+{
+  "config": {
+    "samples": 400,
+    "verbosity": 2.2,
+    "seed": 7,
+    "out": null
+  },
+  "encoding": "cl100k_base",
+  "schemas": {
+    "ticket": {
+      "floor_tokens": 20,
+      "floor_text": "{\"ticket_id\":0,\"category\":\"other\",\"priority\":\"low\",\"summary\":\"\",\"resolved\":false}",
+      "median_document_tokens": 113,
+      "p90_document_tokens": 225
+    },
+    "product": {
+      "floor_tokens": 18,
+      "floor_text": "{\"sku\":\"\",\"title\":\"\",\"price\":0,\"in_stock\":false,\"category\":\"home\"}",
+      "median_document_tokens": 108,
+      "p90_document_tokens": 227
+    },
+    "incident": {
+      "floor_tokens": 30,
+      "floor_text": "{\"incident_id\":0,\"severity\":\"sev1\",\"timeline\":[{\"at\":0,\"note\":\"\"}],\"root_cause\":\"\",\"status\":\"open\"}",
+      "median_document_tokens": 309,
+      "p90_document_tokens": 556
+    }
+  },
+  "caps": {
+    "64": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.0708,
+        "schema_valid": 0.0708,
+        "content_fidelity": 0.0708,
+        "mean_tokens": 63.24,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 892.7
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.0725,
+        "content_fidelity": 0.4142,
+        "mean_tokens": 54.86,
+        "mean_overrun": 0.07,
+        "tokens_per_valid_object": 756.6
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.3998,
+        "mean_tokens": 63.14,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 63.1
+      }
+    },
+    "96": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.2675,
+        "schema_valid": 0.2675,
+        "content_fidelity": 0.2675,
+        "mean_tokens": 90.16,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 337.0
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.2708,
+        "content_fidelity": 0.6001,
+        "mean_tokens": 83.78,
+        "mean_overrun": 0.06,
+        "tokens_per_valid_object": 309.3
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.5843,
+        "mean_tokens": 90.02,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 90.0
+      }
+    },
+    "128": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.4217,
+        "schema_valid": 0.4217,
+        "content_fidelity": 0.4217,
+        "mean_tokens": 111.06,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 263.4
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.4267,
+        "content_fidelity": 0.7165,
+        "mean_tokens": 105.56,
+        "mean_overrun": 0.07,
+        "tokens_per_valid_object": 247.4
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.7073,
+        "mean_tokens": 110.92,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 110.9
+      }
+    },
+    "160": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.5308,
+        "schema_valid": 0.5308,
+        "content_fidelity": 0.5308,
+        "mean_tokens": 127.51,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 240.2
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.5333,
+        "content_fidelity": 0.792,
+        "mean_tokens": 123.27,
+        "mean_overrun": 0.06,
+        "tokens_per_valid_object": 231.1
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.785,
+        "mean_tokens": 127.37,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 127.4
+      }
+    },
+    "192": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.6008,
+        "schema_valid": 0.6008,
+        "content_fidelity": 0.6008,
+        "mean_tokens": 141.4,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 235.3
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.6008,
+        "content_fidelity": 0.8459,
+        "mean_tokens": 137.72,
+        "mean_overrun": 0.04,
+        "tokens_per_valid_object": 229.2
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.8416,
+        "mean_tokens": 141.3,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 141.3
+      }
+    },
+    "256": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.7508,
+        "schema_valid": 0.7508,
+        "content_fidelity": 0.7508,
+        "mean_tokens": 161.96,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 215.7
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.7508,
+        "content_fidelity": 0.9189,
+        "mean_tokens": 159.86,
+        "mean_overrun": 0.04,
+        "tokens_per_valid_object": 212.9
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.9167,
+        "mean_tokens": 161.85,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 161.8
+      }
+    },
+    "320": {
+      "truncate": {
+        "samples": 1200,
+        "parse_valid": 0.8433,
+        "schema_valid": 0.8433,
+        "content_fidelity": 0.8433,
+        "mean_tokens": 174.79,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 207.3
+      },
+      "repair": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 0.8433,
+        "content_fidelity": 0.9548,
+        "mean_tokens": 173.27,
+        "mean_overrun": 0.02,
+        "tokens_per_valid_object": 205.5
+      },
+      "closecost": {
+        "samples": 1200,
+        "parse_valid": 1.0,
+        "schema_valid": 1.0,
+        "content_fidelity": 0.9536,
+        "mean_tokens": 174.72,
+        "mean_overrun": 0.0,
+        "tokens_per_valid_object": 174.7
+      }
+    }
+  },
+  "decode_overhead_us_per_token": 7.26,
+  "wall_seconds": 10.9
+}
